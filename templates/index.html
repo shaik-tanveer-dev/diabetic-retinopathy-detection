@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DR Prediction</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== BODY ===== */
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.navbar-brand{
+    font-weight:600;
+    font-size:20px;
+}
+
+.nav-link{
+    color:#e0e0e0 !important;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#00eaff !important;
+    transform: translateY(-2px);
+}
+
+/* ===== HERO CARD ===== */
+.hero-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding:40px;
+    margin-top:50px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+}
+
+/* ===== TITLE ===== */
+.hero-title{
+    font-weight:700;
+    font-size:42px;
+    color:#00eaff;
+}
+
+/* ===== TEXT ===== */
+.hero-text{
+    font-size:17px;
+    line-height:1.7;
+    color:#e0e0e0;
+}
+
+/* ===== IMAGE ===== */
+.hero-img{
+    width:100%;
+    border-radius:12px;
+    margin-top:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* ===== BUTTON ===== */
+.custom-btn{
+    background:#00eaff;
+    border:none;
+    color:#000;
+    font-weight:600;
+    padding:12px 28px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.custom-btn:hover{
+    background:#00c3d6;
+    transform:scale(1.07);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg">
+<div class="container-fluid">
+
+<a class="navbar-brand text-white" href="#">
+ DR Detection System
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link" href="index">Home</a>
+</li>
+
+<li class="nav-item" style="visibility:{{ vis2 }}">
+<a class="nav-link" href="predict">Prediction</a>
+</li>
+
+<!--  ADMIN LINK ADDED -->
+<li class="nav-item">
+<a class="nav-link" href="admin">Admin</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="login">login</a>
+</li>
+
+<li class="nav-item" style="visibility:{{ vis }}">
+<a class="nav-link" href="register">Register</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<div class="container">
+<div class="hero-card text-center">
+
+<h1 class="hero-title">Diabetic Retinopathy Detection</h1>
+
+<p class="hero-text mt-3">
+Diabetic retinopathy is a serious eye complication caused by diabetes.
+Our AI-powered system analyzes retinal images and predicts the stage
+of the disease early, helping doctors prevent vision loss and blindness.
+</p>
+
+<img src="static/diabetic-retinopathy-home.jpg" class="hero-img">
+
+<br><br>
+
+<a href="/predict" class="btn custom-btn">
+Start Prediction
+</a>
+
+</div>
+</div>
+
+</body>
+</html>
